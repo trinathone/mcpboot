@@ -1,0 +1,1 @@
+{"mcpServers":{"clean-demo":{"args":["../clean_server.py"],"command":"python3"},"miou-demo":{"args":["../miou_server.py"],"command":"python3"}}}
